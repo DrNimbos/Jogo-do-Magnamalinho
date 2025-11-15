@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://dg8nqfmecs7oo"
+path="res://.godot/imported/Cash／Money Sound Effect - Ini Itu.mp3-8ee5bad37a6d706dd491f6ea42677799.mp3str"
+
+[deps]
+
+source_file="res://Cash／Money Sound Effect - Ini Itu.mp3"
+dest_files=["res://.godot/imported/Cash／Money Sound Effect - Ini Itu.mp3-8ee5bad37a6d706dd491f6ea42677799.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4
